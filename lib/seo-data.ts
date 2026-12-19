@@ -2004,7 +2004,7 @@ export const cars: CarPage[] = [
       "ratePerKm": 15,
       "idealFor": "Long-distance highway travel, 6-7 passenger groups, pilgrimage yatras to Somnath & Dwarka."
     },
-    "image": "/images/fleet/toyota-innova-v2.webp",
+    "image": "/images/fleet/Toyota_Inova_1.jpeg",
     "body": "The legendary Toyota Innova is celebrated worldwide for its bulletproof reliability, heavy-duty suspension, and unmatched highway ride quality. Over millions of highway kilometres, the Innova has proven to be the most dependable vehicle on Indian roads, soaking up potholes and uneven expansion joints with utter poise.\n\nAt Brahmani Travels, our Toyota Innova fleet is trusted by families and corporate teams embarking on long multi-day journeys across Gujarat, Rajasthan, and Maharashtra.\n\nKey Specifications & Features:\n- Seating Capacity: 7 Passengers + 1 Chauffeur.\n- Rugged Ladder-Frame Chassis: Outstanding stability and safety at highway cruising speeds.\n- Dual-Zone Climate Control: High-capacity air conditioning system keeping the entire cabin chilled.\n- Generous Legroom & Recline: Deeply cushioned seats with wide armrests ensuring passengers arrive fatigue-free.\n\nIdeal Use Cases:\n- Multi-day pilgrimage circuits (Dwarka, Somnath, Ambaji, Shamlaji).\n- Rajasthan heritage tours (Udaipur, Jodhpur, Mount Abu).\n- Corporate field visits and industrial tours across Gujarat.\n\nFares start from ₹15 per kilometre. Reserve your Toyota Innova by calling +91 89801 41287.",
     "faqs": [
       {

@@ -8,6 +8,7 @@ import {
   ArrowRight,
   Bus as BusIcon,
   Sparkles,
+  Info,
 } from "lucide-react";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import {
@@ -327,12 +328,37 @@ export function FleetSection({
               }}
               className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch"
             >
-              {filteredCars.map((car: Car) => (
-                <FleetCarCard
-                  key={car.slug}
-                  car={car}
-                />
-              ))}
+              {filteredCars.map((car: Car, index: number) => {
+                const isFirstTempoTraveller =
+                  car.type === "Tempo Traveller" &&
+                  filteredCars.findIndex((c) => c.type === "Tempo Traveller") === index;
+
+                return (
+                  <React.Fragment key={car.slug}>
+                    {isFirstTempoTraveller && (
+                      <div className="col-span-full rounded-2xl bg-gradient-to-r from-amber-50 via-amber-50/70 to-white border border-amber-200/90 px-4 py-3.5 sm:px-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-sm">
+                        <div className="flex items-start sm:items-center gap-3">
+                          <div className="w-8 h-8 rounded-xl bg-amber-100 border border-amber-200 flex items-center justify-center shrink-0">
+                            <Info className="w-4 h-4 text-amber-800" />
+                          </div>
+                          <p className="text-xs sm:text-sm text-slate-800 leading-snug">
+                            <span className="font-bold text-[#0A1F5C]">Tempo Travellers:</span>{" "}
+                            Per-km charges vary as per travel season and availability.
+                          </p>
+                        </div>
+                        <a
+                          href={siteConfig.phoneTel}
+                          className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-[#0A1F5C] hover:bg-navy-deep text-white text-xs font-semibold shrink-0 shadow-sm transition-colors"
+                        >
+                          <Phone className="w-3.5 h-3.5" />
+                          <span>Contact for Custom Quote</span>
+                        </a>
+                      </div>
+                    )}
+                    <FleetCarCard car={car} />
+                  </React.Fragment>
+                );
+              })}
             </motion.div>
           )}
         </AnimatePresence>
